@@ -1,17 +1,25 @@
 class Solution {
     public int maxArea(int[] height) {
-        int start = 0;
-        int end = height.length - 1;
+        int i = 0;
+        int j = height.length - 1;
+        int area = 0;
         int maxArea = 0;
-        while (start < end) {
-            int p = Math.min(height[start], height[end]);
-            int area = (end - start) * p;
-            maxArea = Math.max(area, maxArea);
-            if (height[start] < height[end]) {
-                start++;
-            } else {
-                end--;
+
+        while (i < j) {
+
+            // 1. Calculate current area
+            area = (j-i)*Math.min(height[i],height[j]);
+
+            // 2. Update maxArea
+            if(area>maxArea){
+                maxArea = area;
             }
+
+            // 3. Move the smaller pointer
+            if(height[j]>height[i]){
+                i++;
+            } else j--;
+
         }
         return maxArea;
     }
