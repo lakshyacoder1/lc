@@ -8,6 +8,9 @@ class Solution {
             int right = nums.length - 1;
             while(left<right){
                 sum = nums[i]+nums[left]+nums[right];
+                if(Math.abs(target-sum)<Math.abs(target-closestsum)){
+                    closestsum = sum;
+                }
                 if(sum<target){
                     left++;
                 }
@@ -17,9 +20,7 @@ class Solution {
                 else{
                     return sum;
                 }
-                if(Math.abs(target-sum)<Math.abs(target-closestsum)){
-                    closestsum = sum;
-                }
+                
             }
         }
         return closestsum;
