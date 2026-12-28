@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/lakshyacoder1/lc/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/lakshyacoder1/lc/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/lakshyacoder1/lc/tree/master/1004-max-consecutive-ones-iii) |
+| [1672-richest-customer-wealth](https://github.com/lakshyacoder1/lc/tree/master/1672-richest-customer-wealth) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/lakshyacoder1/lc/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1920-build-array-from-permutation](https://github.com/lakshyacoder1/lc/tree/master/1920-build-array-from-permutation) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/lakshyacoder1/lc/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
@@ -208,4 +209,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/lakshyacoder1/lc/tree/master/0303-range-sum-query-immutable) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/lakshyacoder1/lc/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
